@@ -1,0 +1,1788 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kalaung & Click — Content & Digital Marketing Studio</title>
+  <meta name="description" content="Strategic Content Writing, Facebook Page Management & Performance Ads Studio for Myanmar SMEs. Founded by Thurein (#WriteWithThurein)." />
+
+  <!-- Inline SVG Favicon (K&C Brand Kit) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230F172A'/%3E%3Ctext x='8' y='43' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='%23F8FAFC'%3EK%3C/text%3E%3Ctext x='26' y='41' font-family='Arial,sans-serif' font-weight='800' font-size='19' fill='%23F59E0B'%3E%26amp;%3C/text%3E%3Ctext x='39' y='43' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='%23F8FAFC'%3EC%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --navy-950: #090F1D;
+      --navy-900: #0F172A;
+      --navy-800: #1E293B;
+      --navy-700: #334155;
+      --amber-500: #F59E0B;
+      --amber-600: #D97706;
+      --amber-soft: rgba(245, 158, 11, 0.12);
+      --emerald-500: #10B981;
+      --emerald-soft: rgba(16, 185, 129, 0.12);
+      --danger-500: #EF4444;
+      --paper: #F8FAFC;
+      --surface: #FFFFFF;
+      --surface-muted: #F1F5F9;
+      --border-light: #E2E8F0;
+      --border-dark: #334155;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+      --text-light: #CBD5E1;
+      --radius-sm: 4px;
+      --radius-md: 6px;
+      --container: 1160px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans Myanmar', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-main);
+      background-color: var(--paper);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Myanmar', sans-serif;
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ---------- Top Corporate Utility Bar ---------- */
+    .utility-bar {
+      background: var(--navy-950);
+      color: var(--text-light);
+      font-size: 12.5px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .utility-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .utility-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald-500);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25);
+    }
+
+    .utility-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      color: #94A3B8;
+    }
+
+    .utility-links a:hover {
+      color: #FFFFFF;
+    }
+
+    /* ---------- Sticky Navbar ---------- */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 24px;
+    }
+
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .brand-wordmark {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 15.5px;
+      letter-spacing: 0.06em;
+      color: var(--navy-900);
+      text-transform: uppercase;
+    }
+
+    .brand-sub {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      margin-top: 3px;
+    }
+
+    .brand-lockup.dark .brand-name {
+      color: #FFFFFF;
+    }
+
+    .brand-lockup.dark .brand-sub {
+      color: #94A3B8;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--navy-900);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      cursor: pointer;
+      color: var(--navy-900);
+    }
+
+    /* ---------- Buttons ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 11px 20px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--amber-500);
+      color: var(--navy-900);
+      border-color: var(--amber-500);
+    }
+
+    .btn-primary:hover {
+      background: var(--amber-600);
+      border-color: var(--amber-600);
+    }
+
+    .btn-navy {
+      background: var(--navy-900);
+      color: #FFFFFF;
+      border-color: var(--navy-900);
+    }
+
+    .btn-navy:hover {
+      background: var(--navy-800);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: #FFFFFF;
+      border-color: var(--border-dark);
+    }
+
+    .btn-outline-light:hover {
+      border-color: #94A3B8;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .btn-outline-dark {
+      background: #FFFFFF;
+      color: var(--navy-900);
+      border-color: var(--border-light);
+    }
+
+    .btn-outline-dark:hover {
+      border-color: var(--navy-900);
+    }
+
+    /* ---------- Hero Section ---------- */
+    .hero {
+      background-color: var(--navy-900);
+      background-image: radial-gradient(rgba(148, 163, 184, 0.16) 1px, transparent 1px);
+      background-size: 24px 24px;
+      color: #FFFFFF;
+      padding: 84px 0 88px;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--amber-500);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow-bar {
+      width: 24px;
+      height: 2px;
+      background: var(--amber-500);
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 4.2vw, 48px);
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 18px;
+      line-height: 1.24;
+    }
+
+    .hero h1 .accent {
+      color: var(--amber-500);
+    }
+
+    .hero-desc {
+      font-size: 16.5px;
+      color: var(--text-light);
+      max-width: 580px;
+      margin-bottom: 30px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding-top: 26px;
+      border-top: 1px solid rgba(148, 163, 184, 0.2);
+    }
+
+    .metric-val {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .metric-label {
+      font-size: 12.5px;
+      color: #94A3B8;
+      margin-top: 2px;
+    }
+
+    /* Executive Hero Briefing Card */
+    .briefing-card {
+      background: var(--navy-800);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 28px;
+    }
+
+    .briefing-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .briefing-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--navy-900);
+      background: var(--amber-500);
+      padding: 4px 10px;
+      border-radius: 2px;
+    }
+
+    .briefing-code {
+      font-family: 'Inter', monospace;
+      font-size: 12px;
+      color: #94A3B8;
+    }
+
+    .briefing-card h3 {
+      font-size: 20px;
+      color: #FFFFFF;
+      margin-bottom: 10px;
+    }
+
+    .briefing-card p {
+      font-size: 14px;
+      color: var(--text-light);
+      margin-bottom: 20px;
+    }
+
+    .briefing-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .briefing-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13.5px;
+      color: #E2E8F0;
+    }
+
+    .briefing-num {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--amber-500);
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      padding: 2px 6px;
+      border-radius: 3px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* ---------- Industry Strip ---------- */
+    .industry-strip {
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border-light);
+      padding: 22px 0;
+    }
+
+    .industry-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .industry-title {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .industry-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .industry-pill {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy-900);
+      background: var(--surface-muted);
+      border: 1px solid var(--border-light);
+      padding: 6px 14px;
+      border-radius: var(--radius-sm);
+    }
+
+    /* ---------- Shared Section Styling ---------- */
+    section {
+      padding: 84px 0;
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 44px;
+    }
+
+    .section-header.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .section-header.center .eyebrow {
+      justify-content: center;
+    }
+
+    .section-title {
+      font-size: clamp(26px, 3.2vw, 34px);
+      font-weight: 800;
+      color: var(--navy-900);
+      margin-bottom: 12px;
+    }
+
+    .section-desc {
+      font-size: 15.5px;
+      color: var(--text-muted);
+    }
+
+    .dark-section {
+      background: var(--navy-900);
+      color: #FFFFFF;
+    }
+
+    .dark-section .section-title {
+      color: #FFFFFF;
+    }
+
+    .dark-section .section-desc {
+      color: var(--text-light);
+    }
+
+    /* ---------- Core Services ---------- */
+    .cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .corp-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .corp-card:hover {
+      border-color: var(--navy-900);
+      transform: translateY(-2px);
+    }
+
+    .card-index {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--amber-600);
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+    }
+
+    .corp-card h3 {
+      font-size: 19px;
+      color: var(--navy-900);
+      margin-bottom: 10px;
+    }
+
+    .corp-card p {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-light);
+      font-size: 13.5px;
+      color: var(--navy-800);
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: var(--emerald-500);
+      font-weight: 800;
+      margin-right: 8px;
+    }
+
+    /* ---------- 3-Step Methodology ---------- */
+    .method-section {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .method-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--paper);
+    }
+
+    .method-step {
+      padding: 32px 28px;
+      border-right: 1px solid var(--border-light);
+    }
+
+    .method-step:last-child {
+      border-right: none;
+    }
+
+    .step-badge {
+      display: inline-block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      color: #FFFFFF;
+      background: var(--navy-900);
+      padding: 4px 10px;
+      border-radius: 3px;
+      margin-bottom: 16px;
+    }
+
+    .method-step h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: var(--navy-900);
+    }
+
+    .method-step p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    /* ---------- Interactive Copy Lab ---------- */
+    .copylab-section {
+      background: var(--surface-muted);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .lab-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .lab-tab {
+      background: #FFFFFF;
+      color: var(--text-muted);
+      border: 1px solid var(--border-light);
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lab-tab.active {
+      background: var(--navy-900);
+      color: #FFFFFF;
+      border-color: var(--navy-900);
+    }
+
+    .lab-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .copy-box {
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .copy-box.before {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+    }
+
+    .copy-box.after {
+      background: var(--navy-900);
+      color: #FFFFFF;
+      border: 1px solid var(--navy-700);
+    }
+
+    .copy-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border-radius: 3px;
+      width: fit-content;
+      margin-bottom: 18px;
+    }
+
+    .copy-box.before .copy-label {
+      background: #FEE2E2;
+      color: #991B1B;
+    }
+
+    .copy-box.after .copy-label {
+      background: var(--emerald-soft);
+      color: #34D399;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+
+    .copy-sample {
+      font-size: 15px;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+
+    .copy-box.before .copy-sample {
+      color: var(--text-muted);
+    }
+
+    .copy-box.after .copy-sample {
+      color: #F8FAFC;
+    }
+
+    .copy-highlight {
+      color: var(--amber-500);
+      font-weight: 700;
+    }
+
+    .copy-note {
+      font-size: 13px;
+      padding-top: 14px;
+      border-top: 1px solid;
+    }
+
+    .copy-box.before .copy-note {
+      border-color: var(--border-light);
+      color: #991B1B;
+    }
+
+    .copy-box.after .copy-note {
+      border-color: var(--border-dark);
+      color: #94A3B8;
+    }
+
+    /* ---------- Pricing & Rate Card ---------- */
+    .rate-toggle-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 36px;
+    }
+
+    .rate-toggle {
+      display: inline-flex;
+      background: var(--navy-800);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-sm);
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .rate-btn {
+      background: transparent;
+      color: #94A3B8;
+      border: none;
+      padding: 9px 18px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 3px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .rate-btn.active {
+      background: var(--amber-500);
+      color: var(--navy-900);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .price-card {
+      background: var(--navy-800);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 30px 26px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .price-card.featured {
+      border: 2px solid var(--amber-500);
+      background: #162238;
+    }
+
+    .popular-tag {
+      position: absolute;
+      top: -12px;
+      right: 20px;
+      background: var(--amber-500);
+      color: var(--navy-900);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 3px;
+    }
+
+    .tier-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--amber-500);
+      margin-bottom: 6px;
+    }
+
+    .price-card h3 {
+      font-size: 20px;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+    }
+
+    .tier-target {
+      font-size: 13.5px;
+      color: #94A3B8;
+      min-height: 44px;
+      margin-bottom: 18px;
+    }
+
+    .price-amount {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 30px;
+      font-weight: 800;
+      color: #FFFFFF;
+      padding: 16px 0;
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
+      margin-bottom: 20px;
+    }
+
+    .price-unit {
+      font-size: 13px;
+      font-weight: 500;
+      color: #94A3B8;
+    }
+
+    .price-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-bottom: 26px;
+      flex-grow: 1;
+      font-size: 13.5px;
+      color: #E2E8F0;
+    }
+
+    .price-features li::before {
+      content: "✓";
+      color: var(--amber-500);
+      font-weight: 800;
+      margin-right: 8px;
+    }
+
+    .terms-panel {
+      margin-top: 32px;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      font-size: 13px;
+      color: var(--text-light);
+    }
+
+    .terms-panel strong {
+      display: block;
+      color: #FFFFFF;
+      margin-bottom: 4px;
+      font-size: 13.5px;
+    }
+
+    /* ---------- Founder & #WriteWithThurein ---------- */
+    .founder-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .founder-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 32px;
+    }
+
+    .schedule-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .schedule-list li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 14px;
+    }
+
+    .schedule-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .day-pill {
+      min-width: 72px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy-900);
+      background: var(--amber-soft);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      padding: 4px 8px;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+
+    /* ---------- Inquiry & Audit Builder ---------- */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.15fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .contact-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .contact-row {
+      background: var(--navy-800);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      font-size: 14px;
+    }
+
+    .contact-row span {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--amber-500);
+      margin-bottom: 2px;
+    }
+
+    .audit-form-card {
+      background: #FFFFFF;
+      color: var(--text-main);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      border: 1px solid var(--border-light);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy-900);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #CBD5E1;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      color: var(--navy-900);
+      background: #FFFFFF;
+      transition: border-color 0.15s ease;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--navy-900);
+    }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .toast {
+      display: none;
+      margin-top: 14px;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--emerald-soft);
+      border: 1px solid var(--emerald-500);
+      color: #065F46;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .toast.show {
+      display: block;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      background: var(--navy-950);
+      color: #94A3B8;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 44px 0 32px;
+      font-size: 13.5px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .footer-links a:hover {
+      color: #FFFFFF;
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 22px;
+      font-size: 12.5px;
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .cards-3,
+      .method-grid,
+      .lab-grid,
+      .pricing-grid,
+      .terms-panel,
+      .founder-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .method-step {
+        border-right: none;
+        border-bottom: 1px solid var(--border-light);
+      }
+
+      .method-step:last-child {
+        border-bottom: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links, .nav-actions {
+        display: none;
+      }
+
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background: #FFFFFF;
+        border-bottom: 1px solid var(--border-light);
+        padding: 20px 24px;
+        gap: 16px;
+        align-items: flex-start;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 56px 0 64px;
+      }
+
+      section {
+        padding: 64px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status">
+        <span class="status-dot"></span>
+        <span>Yangon, Myanmar • Accepting Q1 2027 Retainer Clients (5 Free Audit Spots Open)</span>
+      </div>
+      <div class="utility-links">
+        <a id="topEmailLink" href="mailto:kalaungandclick@gmail.com">kalaungandclick@gmail.com</a>
+        <a id="topFbLink" href="https://facebook.com/kalaungandclick" target="_blank" rel="noopener">fb.com/kalaungandclick</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Corporate Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <!-- 100% English Corporate Logo -->
+      <a href="#top" class="brand-lockup" aria-label="Kalaung & Click Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="K&C Logo">
+          <rect width="64" height="64" rx="6" fill="#0F172A"/>
+          <path d="M11 19H16.5V29.8L25.2 19H31.8L22.2 30.8L32.4 45H25.5L18.1 34.4L16.5 36.3V45H11V19Z" fill="#F8FAFC"/>
+          <text x="27.5" y="39" fill="#F59E0B" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="16">&</text>
+          <path d="M51.5 24.4C49.7 22.3 47.4 21.3 44.6 21.3C39.8 21.3 36.4 24.8 36.4 30.1C36.4 35.4 39.8 38.9 44.6 38.9C46.8 38.9 48.6 38.2 50.1 36.8L53 40.2C50.7 42.5 47.9 43.7 44.3 43.7C36.7 43.7 31.1 38.2 31.1 30.1C31.1 22 36.7 16.5 44.4 16.5C48.3 16.5 51.5 17.9 53.9 20.7L51.5 24.4Z" fill="#F8FAFC"/>
+          <path d="M47 37L56.5 41.2L52.6 42.9L55 47.2L52.2 48.7L49.8 44.4L47 47.5V37Z" fill="#F59E0B"/>
+        </svg>
+        <div class="brand-wordmark">
+          <span class="brand-name">KALAUNG & CLICK</span>
+          <span class="brand-sub">DIGITAL STUDIO</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#method">Process</a></li>
+        <li><a href="#copylab">Copy Lab</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#founder">#WriteWithThurein</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#audit" class="btn btn-primary">Free 15-Min Audit</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span class="eyebrow-bar"></span>
+          <span>CONTENT & DIGITAL MARKETING STUDIO</span>
+        </div>
+        <h1>From Craft to Conversion — <span class="accent">စာသားကောင်းတွေကနေ ရောင်းအားအထိ</span></h1>
+        <p class="hero-desc">
+          Post တွေ ပုံမှန်တင်ပြီး ကြော်ငြာ Boost နေပေမယ့် Inquiry မတက်တဲ့ SME တွေအတွက် — ဝယ်သူ့စိတ်ကို ထိစေမယ့် Copywriting နဲ့ တိကျတဲ့ Facebook Ads ဗျူဟာကို တစ်နေရာတည်းမှာ စနစ်တကျ တည်ဆောက်ပေးပါတယ်။
+        </p>
+        <div class="hero-cta-group">
+          <a href="#audit" class="btn btn-primary">Free 15-Min Mini Page Audit ယူမယ် →</a>
+          <a href="#pricing" class="btn btn-outline-light">Service Packages ကြည့်မယ်</a>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <div class="metric-val">4-Pillar</div>
+            <div class="metric-label">Structured Content System</div>
+          </div>
+          <div>
+            <div class="metric-val">100%</div>
+            <div class="metric-label">Ads Manager Performance Focus</div>
+          </div>
+          <div>
+            <div class="metric-val">48 Hr</div>
+            <div class="metric-label">Mini Page Audit Turnaround</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="briefing-card">
+        <div class="briefing-header">
+          <span class="briefing-tag">Q1 2027 LAUNCH OFFER</span>
+          <span class="briefing-code">5 SPOTS ONLY</span>
+        </div>
+        <h3>Free 15-Min Mini Page & Ad Audit</h3>
+        <p>ကြော်ငြာခ ထပ်မတိုးခင် သင့် Page ရဲ့ ဘယ်နေရာမှာ ဝယ်သူလွတ်သွားနေလဲဆိုတာ အခမဲ့ စစ်ဆေးပေးပါမယ်။</p>
+        <ul class="briefing-list">
+          <li><span class="briefing-num">01</span><span>Page Bio, Visual Hierarchy & First-Impression Scorecard</span></li>
+          <li><span class="briefing-num">02</span><span>လက်ရှိ Post ၃ ပုဒ်ရဲ့ Hook, Copy & CTA အားနည်းချက် ထောက်ပြခြင်း</span></li>
+          <li><span class="briefing-num">03</span><span>မနက်ဖြန် ချက်ချင်းပြင်သုံးနိုင်မယ့် Action Plan ၃ ချက်</span></li>
+        </ul>
+        <a href="#audit" class="btn btn-primary" style="width: 100%;" onclick="selectPackage('Free 15-Min Mini Page Audit')">
+          Request Free Audit →
+        </a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Target Industries Strip -->
+  <div class="industry-strip">
+    <div class="container industry-inner">
+      <span class="industry-title">Core Focus Industries</span>
+      <div class="industry-tags">
+        <span class="industry-pill">Healthcare & Supplements</span>
+        <span class="industry-pill">Education & Online Training</span>
+        <span class="industry-pill">E-Commerce & Local SME Brands</span>
+        <span class="industry-pill">B2B Professional Services</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow"><span class="eyebrow-bar"></span><span>CORE CAPABILITIES</span></div>
+        <h2 class="section-title">ရိုးရိုး Post ရေးပေးတာထက် — ရလဒ်ထွက်တဲ့ Marketing စနစ် တည်ဆောက်ပေးပါတယ်</h2>
+        <p class="section-desc">လုပ်ငန်းအရွယ်အစားနဲ့ လက်ရှိ Marketing Team အခြေအနေပေါ်မူတည်ပြီး လိုအပ်သလို တွဲဖက်အပ်နှံနိုင်ပါတယ်။</p>
+      </div>
+
+      <div class="cards-3">
+        <article class="corp-card">
+          <div class="card-index">01 / CONTENT STRATEGY</div>
+          <h3>Sales-Focused Copywriting</h3>
+          <p>Feature တွေချည်း ရေးပြတာမျိုးမဟုတ်ဘဲ ဝယ်သူ့ Pain Point ကို တည့်တည့်ထိပြီး Message ဝင်စေမယ့် Copywriting ဝန်ဆောင်မှု။</p>
+          <ul class="check-list">
+            <li>4-Pillar Monthly Content Calendar</li>
+            <li>Scroll-Stopping Hooks & Clear CTAs</li>
+            <li>Policy-Safe Ad Copy (Healthcare & Beauty)</li>
+            <li>Designer-Ready Visual Briefs</li>
+          </ul>
+        </article>
+
+        <article class="corp-card">
+          <div class="card-index">02 / EXECUTION & CREATIVE</div>
+          <h3>Full Facebook Page Management</h3>
+          <p>လုပ်ငန်းရှင်ကိုယ်တိုင် Content နဲ့ Design ခေါင်းစားစရာမလိုအောင် တစ်လစာ စနစ်တကျ ဖန်တီးစီမံပေးခြင်း။</p>
+          <ul class="check-list">
+            <li>4:5 High-Converting Graphic & Carousels</li>
+            <li>Short-Form Video / Reels Editing</li>
+            <li>Consistent Brand Identity & Scheduling</li>
+            <li>Comment Moderation & Monthly Reporting</li>
+          </ul>
+        </article>
+
+        <article class="corp-card">
+          <div class="card-index">03 / PERFORMANCE MEDIA</div>
+          <h3>Facebook Ads & Funnel Setup</h3>
+          <p>Boost ခလုတ်နှိပ်ရုံနဲ့ ဘတ်ဂျက်မကုန်စေဘဲ Meta Ads Manager မှတစ်ဆင့် Target Audience အတိအကျ ချိန်ညှိပေးခြင်း။</p>
+          <ul class="check-list">
+            <li>Meta Ads Manager Campaign Architecture</li>
+            <li>Audience & Creative A/B Testing</li>
+            <li>Retargeting Funnel Optimization</li>
+            <li>Data-Driven Monthly KPI Review</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Step Method -->
+  <section id="method" class="method-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow"><span class="eyebrow-bar"></span><span>OUR METHODOLOGY</span></div>
+        <h2 class="section-title">The "Craft to Conversion" 3-Step Process</h2>
+        <p class="section-desc">Client အသစ်တိုင်းကို စိတ်ကူးပေါ်သလို မလုပ်ဘဲ တိုင်းတာလို့ရတဲ့ SOP စနစ် ၃ ဆင့်နဲ့ ကိုင်တွယ်ပါတယ်။</p>
+      </div>
+
+      <div class="method-grid">
+        <div class="method-step">
+          <span class="step-badge">STEP 01 • DAY 1–3</span>
+          <h3>Audit & Positioning</h3>
+          <p>လက်ရှိ Page, Ad Account နဲ့ ပြိုင်ဘက်ဈေးကွက်ကို သုံးသပ်ပြီး ဝယ်သူဆုံးဖြတ်ချက်ချစေမယ့် Core Message နဲ့ 4-Pillar Roadmap ချမှတ်ပါတယ်။</p>
+        </div>
+        <div class="method-step">
+          <span class="step-badge">STEP 02 • DAY 4–15</span>
+          <h3>Strategic Craft</h3>
+          <p>တစ်လစာ Content Calendar ကို ကြိုတင်အတည်ပြုချက်ယူပြီး Conversion-focused Copywriting, Graphic Design နဲ့ Reels တွေကို Brand Identity တစ်ပြေးညီ ထုတ်လုပ်ပါတယ်။</p>
+        </div>
+        <div class="method-step">
+          <span class="step-badge">STEP 03 • DAY 16–30</span>
+          <h3>Performance & Scale</h3>
+          <p>Ads Manager မှာ Creative & Audience စမ်းသပ်ထိန်းညှိပြီး လကုန်တိုင်း ရှင်းလင်းတဲ့ Performance Report နဲ့ နောက်လအတွက် Growth Plan ပြန်လည်ဆွေးနွေးပါတယ်။</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Before & After Copy Lab -->
+  <section id="copylab" class="copylab-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow"><span class="eyebrow-bar"></span><span>INTERACTIVE COPY LAB</span></div>
+        <h2 class="section-title">Before & After — စာသားပြောင်းလိုက်ရုံနဲ့ ဘာတွေကွာသွားလဲ?</h2>
+        <p class="section-desc">အောက်က လုပ်ငန်းအမျိုးအစား Tab တွေကို နှိပ်ပြီး ပုံမှန် Post နဲ့ Kalaung & Click ရဲ့ Conversion Copy ကို နှိုင်းယှဉ်ကြည့်ပါ။</p>
+      </div>
+
+      <div class="lab-tabs" role="tablist">
+        <button class="lab-tab active" data-lab="sme" role="tab">Local SME / Skincare</button>
+        <button class="lab-tab" data-lab="health" role="tab">Healthcare & Supplements</button>
+        <button class="lab-tab" data-lab="edu" role="tab">Education & Online Class</button>
+      </div>
+
+      <div class="lab-grid">
+        <div class="copy-box before">
+          <span class="copy-label">✕ BEFORE — ပုံမှန် မရောင်းရတဲ့ပုံစံ</span>
+          <div class="copy-sample" id="labBeforeText"></div>
+          <div class="copy-note" id="labBeforeNote"></div>
+        </div>
+        <div class="copy-box after">
+          <span class="copy-label">✓ AFTER — KALAUNG & CLICK REWRITE</span>
+          <div class="copy-sample" id="labAfterText"></div>
+          <div class="copy-note" id="labAfterNote"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Packages & MMK Rate Card -->
+  <section id="pricing" class="dark-section">
+    <div class="container">
+      <div class="section-header center">
+        <div class="eyebrow"><span class="eyebrow-bar"></span><span>TRANSPARENT INVESTMENT</span></div>
+        <h2 class="section-title">Service Packages & Rate Card (MMK)</h2>
+        <p class="section-desc">လုပ်ငန်းလိုအပ်ချက်အလိုက် ရွေးချယ်နိုင်တဲ့ Package ၃ မျိုး — Q1 2027 Launch Rate ဖြင့် စတင်လက်တွဲနိုင်ပါပြီ။</p>
+      </div>
+
+      <div class="rate-toggle-wrap">
+        <div class="rate-toggle" role="group" aria-label="Rate Schedule Toggle">
+          <button class="rate-btn active" id="btnQ1Rate" type="button">Q1 2027 Launch Rate</button>
+          <button class="rate-btn" id="btnStdRate" type="button">Standard Agency Rate</button>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Tier 1 -->
+        <div class="price-card">
+          <div class="tier-label">TIER 01 • MONTHLY</div>
+          <h3>Growth Content Package</h3>
+          <p class="tier-target">In-house Designer ရှိပြီးသား SME များနှင့် စာသားအားနည်းနေသော Page များအတွက်</p>
+          <div class="price-amount">
+            <span data-q1="400,000" data-std="500,000" class="dynamic-price">400,000</span>
+            <span class="price-unit">MMK / လ</span>
+          </div>
+          <ul class="price-features">
+            <li>Monthly Content Calendar + Copywriting ၁၂ ပုဒ်</li>
+            <li>Post တိုင်းအတွက် အသေးစိတ် Design Brief</li>
+            <li>Sales & Policy-Safe Ad Copy ၃ မျိုး</li>
+            <li>Post တစ်ပုဒ်လျှင် ပြင်ဆင်ခွင့် (Revisions) ၂ ကြိမ်</li>
+            <li>လကုန် Content Performance Review (၁၅ မိနစ်)</li>
+          </ul>
+          <a href="#audit" class="btn btn-outline-light" style="width:100%;" onclick="selectPackage('Tier 1: Growth Content Package')">
+            Select Tier 1
+          </a>
+        </div>
+
+        <!-- Tier 2 (Featured) -->
+        <div class="price-card featured">
+          <span class="popular-tag">MOST POPULAR</span>
+          <div class="tier-label">TIER 02 • FULL RETAINER</div>
+          <h3>Full Digital Retainer</h3>
+          <p class="tier-target">Marketing Team မရှိသေးသော SME များ — Content, Design, Video နှင့် Ads အစအဆုံး အပ်လိုသူများအတွက်</p>
+          <div class="price-amount">
+            <span data-q1="950,000" data-std="1,200,000" class="dynamic-price">950,000</span>
+            <span class="price-unit">MMK / လ</span>
+          </div>
+          <ul class="price-features">
+            <li>Content Calendar + Sales Copywriting ၁၆ ပုဒ်</li>
+            <li>Static / Carousel Graphic Design ၁၂ ခု</li>
+            <li>Short-Form Video / Reels Editing ၄ ခု</li>
+            <li>Full Page Scheduling & Comment Moderation</li>
+            <li>Meta Ads Manager Setup & Optimization ($300 spend အထိ)</li>
+            <li>Monthly PDF Performance Report + 30-Min Strategy Call</li>
+          </ul>
+          <a href="#audit" class="btn btn-primary" style="width:100%;" onclick="selectPackage('Tier 2: Full Digital Retainer')">
+            Select Tier 2 →
+          </a>
+        </div>
+
+        <!-- Tier 3 -->
+        <div class="price-card">
+          <div class="tier-label">TIER 03 • ONE-TIME</div>
+          <h3>Audit & Strategy Setup</h3>
+          <p class="tier-target">ကြော်ငြာရှုံးနေသော (သို့) ကိုယ်တိုင် Run ရန် လမ်းကြောင်းအတိအကျ လိုချင်သော Page များအတွက်</p>
+          <div class="price-amount">
+            <span data-q1="250,000" data-std="350,000" class="dynamic-price">250,000</span>
+            <span class="price-unit">MMK (တစ်ကြိမ်)</span>
+          </div>
+          <ul class="price-features">
+            <li>Full Page & Meta Ad Account Audit Report (PDF)</li>
+            <li>၃ လစာ 4-Pillar Content Roadmap + Sample Copy ၃ ပုဒ်</li>
+            <li>Page Bio, Pinned Post & Messenger Auto-Reply Setup</li>
+            <li>Core Target Audience & Ad Funnel Setup</li>
+            <li>45-Min 1-on-1 Strategy Consultation Call</li>
+          </ul>
+          <a href="#audit" class="btn btn-outline-light" style="width:100%;" onclick="selectPackage('Tier 3: Audit & Strategy Setup')">
+            Select Tier 3
+          </a>
+        </div>
+      </div>
+
+      <div class="terms-panel">
+        <div>
+          <strong>Facebook Ad Spend</strong>
+          ဖော်ပြပါ နှုန်းထားများတွင် Facebook ကြော်ငြာခ မပါဝင်ပါ — Client ၏ ကတ်ဖြင့် တိုက်ရိုက်ချိတ်ဆက်ပေးချေရမည်။
+        </div>
+        <div>
+          <strong>Audit Upgrade Credit</strong>
+          Tier 3 ဝယ်ယူပြီး ၁၄ ရက်အတွင်း ၃ လစာ Retainer ကူးပြောင်းပါက Audit ကြေး၏ ၅၀% ကို ပြန်လည်လျှော့ပေးမည်။
+        </div>
+        <div>
+          <strong>Add-On & Production</strong>
+          Extra Post/Design (55k), Extra Reels (45k–75k) နှင့် On-site Product Photoshoot များကို သီးခြား Quotation ပေးပါသည်။
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder & #WriteWithThurein -->
+  <section id="founder">
+    <div class="container founder-grid">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-bar"></span><span>FOUNDER-LED INSIGHTS</span></div>
+        <h2 class="section-title">Founded by Thurein (<span style="color: var(--amber-600);">#WriteWithThurein</span>)</h2>
+        <p class="section-desc" style="margin-bottom: 18px;">
+          <strong>Kalaung & Click</strong> ကို "စာသားကောင်းတွေက လုပ်ငန်းရဲ့ အကောင်းဆုံး အရောင်းဝန်ထမ်းဖြစ်တယ်" ဆိုတဲ့ ယုံကြည်ချက်နဲ့ တည်ထောင်ထားပါတယ်။ Healthcare, Supplements နဲ့ SME Digital Marketing လက်တွေ့အတွေ့အကြုံတွေကို အခြေခံပြီး အလုပ်မဖြစ်တဲ့ Theory တွေအစား ရလဒ်ထွက်တဲ့ Execution ကိုပဲ အဓိကထားပါတယ်။
+        </p>
+        <p class="section-desc" style="margin-bottom: 26px;">
+          ကျွန်တော်တို့နဲ့ အလုပ်မအပ်သေးရင်တောင် Facebook Page မှာ အပတ်စဉ် မျှဝေနေတဲ့ <strong>#WriteWithThurein</strong> Marketing Framework တွေကို အခမဲ့ လေ့လာအသုံးချနိုင်ပါတယ်။
+        </p>
+        <a id="founderFbBtn" href="https://facebook.com/kalaungandclick" target="_blank" rel="noopener" class="btn btn-navy">
+          Follow #WriteWithThurein on Facebook →
+        </a>
+      </div>
+
+      <div class="founder-card">
+        <div class="card-index" style="margin-bottom: 6px;">WEEKLY CONTENT SCHEDULE</div>
+        <h3 style="font-size: 20px; margin-bottom: 4px;">Facebook Page မှာ အပတ်စဉ် ရရှိမည့် Insights</h3>
+        <ul class="schedule-list">
+          <li>
+            <span class="day-pill">အင်္ဂါ</span>
+            <div><strong>#WriteWithThurein Frameworks:</strong> SME တွေ လက်တွေ့သုံးနိုင်မယ့် Copywriting & Ads ဗျူဟာများ</div>
+          </li>
+          <li>
+            <span class="day-pill">ကြာသပတေး</span>
+            <div><strong>Before & After Breakdown:</strong> မရောင်းရတဲ့ Ad Copy တွေကို ဝယ်ချင်အောင် ပြန်ပြင်ရေးပြခြင်း</div>
+          </li>
+          <li>
+            <span class="day-pill">စနေ</span>
+            <div><strong>Marketing Systems:</strong> Content Calendar, Design Brief နဲ့ AI Workflow Checklist များ</div>
+          </li>
+          <li>
+            <span class="day-pill">တနင်္ဂနွေ</span>
+            <div><strong>Proof & Strategy:</strong> Case Studies, Page Growth Insights နှင့် Free Audit ဖိတ်ခေါ်ချက်များ</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Free Audit & Brief Builder -->
+  <section id="audit" class="dark-section">
+    <div class="container contact-grid">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-bar"></span><span>START A CONVERSATION</span></div>
+        <h2 class="section-title">သင့် Page အတွက် Free 15-Min Mini Audit (သို့) Consultation တောင်းဆိုပါ</h2>
+        <p class="section-desc">
+          ညာဘက်က Form မှာ လုပ်ငန်းအချက်အလက် အကျဉ်းချုပ်ဖြည့်ပြီး ခလုတ်နှိပ်လိုက်တာနဲ့ စာသားအသင့်စီပြီးသား Messenger သို့မဟုတ် Email ဆီ တိုက်ရိုက်ပို့နိုင်ပါတယ်။
+        </p>
+
+        <div class="contact-meta">
+          <div class="contact-row">
+            <span>FACEBOOK PAGE & MESSENGER</span>
+            <a id="contactFbDisplay" href="https://facebook.com/kalaungandclick" target="_blank" rel="noopener">fb.com/kalaungandclick</a>
+          </div>
+          <div class="contact-row">
+            <span>BUSINESS EMAIL</span>
+            <a id="contactEmailDisplay" href="mailto:kalaungandclick@gmail.com">kalaungandclick@gmail.com</a>
+          </div>
+          <div class="contact-row">
+            <span>PHONE / VIBER (OFFICE HOURS: 9 AM – 6 PM)</span>
+            <span id="contactPhoneDisplay" style="color: #FFFFFF; font-size: 14px; font-weight: 500; text-transform: none; letter-spacing: 0;">+95 9 XXX XXX XXX</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="audit-form-card">
+        <h3 style="font-size: 20px; margin-bottom: 6px;">Quick Inquiry & Audit Brief Builder</h3>
+        <p style="font-size: 13.5px; color: var(--text-muted); margin-bottom: 22px;">အချက်အလက်ဖြည့်ပြီး အဆင်ပြေရာ Channel ကနေ ပေးပို့နိုင်ပါတယ်။ ၄၈ နာရီအတွင်း ပြန်လည်ဆက်သွယ်ပေးပါမယ်။</p>
+
+        <form id="briefForm" onsubmit="return false;">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="clientName">အမည် (Your Name) *</label>
+              <input type="text" id="clientName" placeholder="ဥပမာ — Ko Min / Ma Su" required />
+            </div>
+            <div class="form-group">
+              <label for="brandName">Brand / လုပ်ငန်းအမည် *</label>
+              <input type="text" id="brandName" placeholder="ဥပမာ — Apex Wellness" required />
+            </div>
+            <div class="form-group full">
+              <label for="pageLink">Facebook Page Link *</label>
+              <input type="url" id="pageLink" placeholder="https://facebook.com/yourpage" required />
+            </div>
+            <div class="form-group">
+              <label for="industry">လုပ်ငန်းအမျိုးအစား (Industry)</label>
+              <select id="industry">
+                <option value="Healthcare / Supplements">Healthcare & Supplements</option>
+                <option value="Education / Online Training">Education & Online Training</option>
+                <option value="E-Commerce / Skincare / Retail">E-Commerce / Retail / Beauty</option>
+                <option value="B2B / Local Service">B2B / Local SME Service</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="packageSelect">စိတ်ဝင်စားသော ဝန်ဆောင်မှု</label>
+              <select id="packageSelect">
+                <option value="Free 15-Min Mini Page Audit">Free 15-Min Mini Page Audit</option>
+                <option value="Tier 1: Growth Content Package">Tier 1: Growth Content Package</option>
+                <option value="Tier 2: Full Digital Retainer">Tier 2: Full Digital Retainer</option>
+                <option value="Tier 3: Audit & Strategy Setup">Tier 3: Audit & Strategy Setup</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="challenge">လက်ရှိ အဓိကကြုံနေရတဲ့ ပြဿနာ (Optional)</label>
+              <textarea id="challenge" rows="3" placeholder="ဥပမာ — Boost နှိပ်ပေမယ့် Inquiry မတက်ဘူး / Content ပုံမှန်ရေးဖို့ အချိန်မရှိဘူး"></textarea>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-primary" onclick="sendViaMessenger()">Send via Messenger →</button>
+            <button type="button" class="btn btn-navy" onclick="sendViaEmail()">Send via Email</button>
+            <button type="button" class="btn btn-outline-dark" onclick="copyBrief()">Copy Brief</button>
+          </div>
+          <div class="toast" id="formToast"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (100% English Brand Lockup) -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <a href="#top" class="brand-lockup dark">
+          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="K&C Logo">
+            <rect width="64" height="64" rx="6" fill="#1E293B"/>
+            <path d="M11 19H16.5V29.8L25.2 19H31.8L22.2 30.8L32.4 45H25.5L18.1 34.4L16.5 36.3V45H11V19Z" fill="#F8FAFC"/>
+            <text x="27.5" y="39" fill="#F59E0B" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="16">&</text>
+            <path d="M51.5 24.4C49.7 22.3 47.4 21.3 44.6 21.3C39.8 21.3 36.4 24.8 36.4 30.1C36.4 35.4 39.8 38.9 44.6 38.9C46.8 38.9 48.6 38.2 50.1 36.8L53 40.2C50.7 42.5 47.9 43.7 44.3 43.7C36.7 43.7 31.1 38.2 31.1 30.1C31.1 22 36.7 16.5 44.4 16.5C48.3 16.5 51.5 17.9 53.9 20.7L51.5 24.4Z" fill="#F8FAFC"/>
+            <path d="M47 37L56.5 41.2L52.6 42.9L55 47.2L52.2 48.7L49.8 44.4L47 47.5V37Z" fill="#F59E0B"/>
+          </svg>
+          <div class="brand-wordmark">
+            <span class="brand-name">KALAUNG & CLICK</span>
+            <span class="brand-sub">DIGITAL STUDIO</span>
+          </div>
+        </a>
+
+        <div class="footer-links">
+          <a href="#services">Services</a>
+          <a href="#method">Process</a>
+          <a href="#copylab">Copy Lab</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#founder">#WriteWithThurein</a>
+          <a href="#audit">Free Audit</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2027 KALAUNG & CLICK DIGITAL STUDIO. All rights reserved.</span>
+        <span>From Craft to Conversion • Yangon, Myanmar</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* ==========================================================
+       1. BRAND CONTACT CONFIG — ဒီတစ်နေရာတည်းမှာ ပြင်ရုံနဲ့ Website တစ်ခုလုံး Update ဖြစ်ပါမယ်
+       ========================================================== */
+    const BRAND_CONFIG = {
+      facebookUsername: "kalaungandclick",        // Facebook Page Username ထည့်ပါ
+      email: "kalaungandclick@gmail.com",         // Business Email ထည့်ပါ
+      phoneDisplay: "+95 9 XXX XXX XXX"           // Viber / Phone နံပါတ် ထည့်ပါ
+    };
+
+    // Apply Contact Config
+    document.getElementById("topEmailLink").textContent = BRAND_CONFIG.email;
+    document.getElementById("topEmailLink").href = "mailto:" + BRAND_CONFIG.email;
+    document.getElementById("contactEmailDisplay").textContent = BRAND_CONFIG.email;
+    document.getElementById("contactEmailDisplay").href = "mailto:" + BRAND_CONFIG.email;
+
+    const fbUrl = "https://facebook.com/" + BRAND_CONFIG.facebookUsername;
+    document.getElementById("topFbLink").textContent = "https://www.facebook.com/kalaungandclick;
+    document.getElementById("topFbLink").href = https://www.facebook.com/kalaungandclick;
+    document.getElementById("founderFbBtn").href = https://www.facebook.com/kalaungandclick;
+    document.getElementById("contactFbDisplay").textContent = "https://www.facebook.com/kalaungandclick";
+    document.getElementById("contactFbDisplay").href = https://www.facebook.com/kalaungandclick;
+    document.getElementById("contactPhoneDisplay").textContent = BRAND_CONFIG.phoneDisplay;
+
+    /* ==========================================================
+       2. MOBILE NAVIGATION TOGGLE
+       ========================================================== */
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navLinks.querySelectorAll("a").forEach(a => {
+      a.addEventListener("click", () => navLinks.classList.remove("open"));
+    });
+
+    /* ==========================================================
+       3. INTERACTIVE BEFORE & AFTER COPY LAB
+       ========================================================== */
+    const COPY_LAB_DATA = {
+      sme: {
+        before: "🎉 နှစ်သစ် Promotion ကြီး လာပါပြီနော်! ၁၀% Discount ချထားပေးပါတယ်။ ပစ္စည်းလေးတွေက အရမ်းကောင်းလို့ အမြန်လာဝယ်ကြပါဦးရှင့်။ စိတ်ဝင်စားရင် CB လာမေးပါ။",
+        beforeNote: "အားနည်းချက် — Discount ပဲ ရှေ့တန်းတင်ထားပြီး ဝယ်သူ့ပြဿနာ၊ ကန့်သတ်ချက် (Urgency) နဲ့ တိကျတဲ့ CTA မပါဝင်ပါ။",
+        after: "<span class='copy-highlight'>နှစ်သစ်မှာ အသားအရေ ခြောက်သွေ့ညစ်နွမ်းနေတာကို ၇ ရက်အတွင်း ပြန်စိုပြေစေချင်လား?</span><br><br>ဇန်နဝါရီ ၁၀ ရက်နေ့အထိ မှာယူသူ အဦးဆုံး ၃၀ ဦးအတွက် ၁၀% Off + Free Skin Guide လက်ဆောင်ပါဝင်ပါတယ်။ Comment မှာ <strong>'GLOW'</strong> လို့ ရေးခဲ့ရင် အသေးစိတ် ချက်ချင်းပို့ပေးပါမယ်။",
+        afterNote: "အားသာချက် — Outcome-driven Hook + တိကျသော Urgency (၃၀ ဦး) + Keyword CTA ကြောင့် Engagement နှင့် Inquiry နှစ်မျိုးလုံး တက်စေပါသည်။"
+      },
+      health: {
+        before: "ဒီဗီတာမင်ဆေးကို သောက်ရင် အသည်းရောဂါနဲ့ မောပန်းတာတွေ ၁၀၀% ပျောက်ကင်းစေပါတယ်။ နိုင်ငံခြားထုတ် ပစ္စည်းစစ်စစ်ပါ။ ဝယ်ချင်ရင် ဖုန်းဆက်ပါ။",
+        beforeNote: "အားနည်းချက် — 'ရောဂါ ၁၀၀% ပျောက်ကင်း' ဆိုတဲ့ စကားလုံးကြောင့် Meta Ad Policy Reject/Account Ban ထိနိုင်ပြီး ဝယ်သူယုံကြည်မှုလည်း လျော့စေပါသည်။",
+        after: "<span class='copy-highlight'>နေ့လယ်ရောက်တာနဲ့ ခေါင်းမကြည်ဘဲ အလုပ်လုပ်ရတာ အာရုံမစိုက်နိုင် ဖြစ်နေပြီလား?</span><br><br>နေ့စဉ် အလုပ်ဖိစီးပြီး အအိပ်နည်းသူတွေအတွက် ကိုယ်ခံအားနဲ့ နေ့စဉ်လန်းဆန်းမှုကို အားဖြည့်ပေးမယ့် Daily Supplement။ FDA မှတ်ပုံတင်ပြီးသားမို့ စိတ်ချစွာ သုံးစွဲနိုင်ပါတယ်။ သောက်သုံးနည်းနဲ့ ဈေးနှုန်းသိရန် Comment မှာ <strong>'INFO'</strong> လို့ ရေးခဲ့ပါ။",
+        afterNote: "အားသာချက် — Policy 100% ဘေးကင်းပြီး နေ့စဉ်လူနေမှု Pain Point နဲ့ FDA Trust Proof ကို တွဲဖက်ဖော်ပြထားပါသည်။"
+      },
+      edu: {
+        before: "Digital Marketing သင်တန်း အပတ်စဉ် (၅) ဖွင့်ပါပြီ။ သင်တန်းကြေး ၁၅၀,၀၀၀ ကျပ်။ အပတ်စဉ် စနေ၊ တနင်္ဂနွေ ည ၇ နာရီ။ တက်ချင်သူများ Inbox လာအပ်ပါ။",
+        beforeNote: "အားနည်းချက် — အချိန်ဇယားနဲ့ ဈေးနှုန်းပဲ ပါဝင်တဲ့အတွက် တခြားသင်တန်းတွေနဲ့ ဈေးတစ်ခုတည်းသာ အပြိုင်ခံရပါမယ်။",
+        after: "<span class='copy-highlight'>ကိုယ့် Page ကို ကိုယ်တိုင် Boost နှိပ်နေပေမယ့် ကြော်ငြာခပဲကုန်ပြီး အရောင်းမထွက်ဖြစ်နေလား?</span><br><br>Theory တွေချည်းမဟုတ်ဘဲ ၄ ပတ်အတွင်း ကိုယ့်လုပ်ငန်းအတွက် Content Calendar + Ads Manager ကို လက်တွေ့တည်ဆောက်နိုင်မယ့် SME Marketing Bootcamp။ ၁ ဦးချင်း Feedback ပေးမှာမို့ ၁၅ ဦးသာ လက်ခံပါမယ် — Syllabus ကြည့်ရန် <strong>'CLASS'</strong> လို့ မန့်ခဲ့ပါ။",
+        afterNote: "အားသာချက် — ကျောင်းသားရမယ့် လက်တွေ့ Transformation နဲ့ Class Size ကန့်သတ်ချက်ကို ရှင်းရှင်းလင်းလင်း ပြသထားပါသည်။"
+      }
+    };
+
+    function renderCopyLab(key) {
+      const item = COPY_LAB_DATA[key];
+      document.getElementById("labBeforeText").innerHTML = item.before;
+      document.getElementById("labBeforeNote").textContent = item.beforeNote;
+      document.getElementById("labAfterText").innerHTML = item.after;
+      document.getElementById("labAfterNote").textContent = item.afterNote;
+    }
+
+    document.querySelectorAll(".lab-tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".lab-tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderCopyLab(btn.dataset.lab);
+      });
+    });
+    renderCopyLab("sme");
+
+    /* ==========================================================
+       4. Q1 LAUNCH RATE vs STANDARD AGENCY RATE TOGGLE
+       ========================================================== */
+    const btnQ1 = document.getElementById("btnQ1Rate");
+    const btnStd = document.getElementById("btnStdRate");
+    const priceEls = document.querySelectorAll(".dynamic-price");
+
+    btnQ1.addEventListener("click", () => {
+      btnQ1.classList.add("active");
+      btnStd.classList.remove("active");
+      priceEls.forEach(el => el.textContent = el.dataset.q1);
+    });
+
+    btnStd.addEventListener("click", () => {
+      btnStd.classList.add("active");
+      btnQ1.classList.remove("active");
+      priceEls.forEach(el => el.textContent = el.dataset.std);
+    });
+
+    /* ==========================================================
+       5. PACKAGE AUTO-SELECT & INQUIRY BRIEF BUILDER
+       ========================================================== */
+    function selectPackage(pkgValue) {
+      const sel = document.getElementById("packageSelect");
+      if (sel) sel.value = pkgValue;
+    }
+
+    function buildBriefText() {
+      const name = document.getElementById("clientName").value.trim() || "[Not provided]";
+      const brand = document.getElementById("brandName").value.trim() || "[Not provided]";
+      const link = document.getElementById("pageLink").value.trim() || "[Not provided]";
+      const industry = document.getElementById("industry").value;
+      const pkg = document.getElementById("packageSelect").value;
+      const challenge = document.getElementById("challenge").value.trim() || "General inquiry";
+
+      return [
+        "မင်္ဂလာပါ Kalaung & Click — Website ကနေ ဆက်သွယ်လိုက်တာပါ။",
+        "----------------------------",
+        "• Name: " + name,
+        "• Brand / Business: " + brand,
+        "• Facebook Page: " + link,
+        "• Industry: " + industry,
+        "• Interested Service: " + pkg,
+        "• Main Challenge: " + challenge
+      ].join("\n");
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("formToast");
+      toast.textContent = msg;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 5000);
+    }
+
+    function sendViaMessenger() {
+      const text = buildBriefText();
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(text).catch(() => {});
+      }
+      const messengerUrl = "https://m.me/" + https://www.facebook.com/kalaungandclick + "?text=" + encodeURIComponent(text);
+      window.open(messengerUrl, "_blank", "noopener");
+      showToast("Messenger ဖွင့်ပေးလိုက်ပါပြီ — စာသားကိုလည်း Clipboard ထဲ Copy ကူးပေးထားပါတယ် (Paste လုပ်ပြီး ပို့နိုင်ပါတယ်)။");
+    }
+
+    function sendViaEmail() {
+      const brand = document.getElementById("brandName").value.trim() || "New Client";
+      const pkg = document.getElementById("packageSelect").value;
+      const subject = "[Kalaung & Click Inquiry] " + brand + " — " + pkg;
+      const body = buildBriefText();
+      window.location.href = "mailto:" + BRAND_CONFIG.email + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      showToast("Email App ဖွင့်ပေးလိုက်ပါပြီ။");
+    }
+
+    function copyBrief() {
+      const text = buildBriefText();
+      navigator.clipboard.writeText(text).then(() => {
+        showToast("Brief စာသားကို Copy ကူးပြီးပါပြီ — Messenger / Viber မှာ Paste ချပြီး တိုက်ရိုက်ပို့နိုင်ပါတယ်။");
+      }).catch(() => {
+        showToast("Copy မရပါက စာသားကို ကိုယ်တိုင်ကူးယူပေးပါ။");
+      });
+    }
+  </script>
+</body>
+</html>
