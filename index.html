@@ -3,296 +3,500 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kalaung & Click — Strategic Copywriting & Performance Meta Ads</title>
-  <meta name="description" content="ကလောင်နဲ့ ကလစ် — မြန်မာ SME လုပ်ငန်းများအတွက် စနစ်ကျသော Content Strategy၊ Copywriting နှင့် Meta Ads Management ဝန်ဆောင်မှု။" />
+  <title>Kalaung & Click — Content & Digital Marketing Studio</title>
+  <meta name="description" content="Strategic Content Writing, Facebook Page Management & Performance Ads Studio for Myanmar SMEs. Founded by Thurein (#WriteWithThurein)." />
+
+  <!-- Inline SVG Favicon (K&C Brand Kit) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230F172A'/%3E%3Ctext x='8' y='43' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='%23F8FAFC'%3EK%3C/text%3E%3Ctext x='26' y='41' font-family='Arial,sans-serif' font-weight='800' font-size='19' fill='%23F59E0B'%3E%26amp;%3C/text%3E%3Ctext x='39' y='43' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='%23F8FAFC'%3EC%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- External Stylesheet -->
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <!-- Header & Navigation -->
-  <header class="site-header" id="top">
-    <div class="container nav-container">
-      <a href="#top" class="brand-logo" aria-label="Kalaung & Click Home">
-        <span class="monogram">K<span class="amp">&</span>C<span class="cursor-icon">↖</span></span>
-        <span class="brand-text">
-          <strong>KALAUNG & CLICK</strong>
-          <small>ကလောင်နဲ့ ကလစ်</small>
-        </span>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status">
+        <span class="status-dot"></span>
+        <span>Yangon, Myanmar • Accepting Q1 2027 Retainer Clients (5 Free Audit Spots Open)</span>
+      </div>
+      <div class="utility-links">
+        <a id="topEmailLink" href="mailto:myogyiwriter@gmail.com">myogyiwriter@gmail.com</a>
+        <a id="topFbLink" href="https://www.facebook.com/kalaungandclick" target="_blank" rel="noopener">fb.com/kalaungandclick</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Corporate Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <!-- 100% English Corporate Logo -->
+      <a href="#top" class="brand-lockup" aria-label="Kalaung & Click Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="K&C Logo">
+          <rect width="64" height="64" rx="6" fill="#0F172A"/>
+          <path d="M11 19H16.5V29.8L25.2 19H31.8L22.2 30.8L32.4 45H25.5L18.1 34.4L16.5 36.3V45H11V19Z" fill="#F8FAFC"/>
+          <text x="27.5" y="39" fill="#F59E0B" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="16">&</text>
+          <path d="M51.5 24.4C49.7 22.3 47.4 21.3 44.6 21.3C39.8 21.3 36.4 24.8 36.4 30.1C36.4 35.4 39.8 38.9 44.6 38.9C46.8 38.9 48.6 38.2 50.1 36.8L53 40.2C50.7 42.5 47.9 43.7 44.3 43.7C36.7 43.7 31.1 38.2 31.1 30.1C31.1 22 36.7 16.5 44.4 16.5C48.3 16.5 51.5 17.9 53.9 20.7L51.5 24.4Z" fill="#F8FAFC"/>
+          <path d="M47 37L56.5 41.2L52.6 42.9L55 47.2L52.2 48.7L49.8 44.4L47 47.5V37Z" fill="#F59E0B"/>
+        </svg>
+        <div class="brand-wordmark">
+          <span class="brand-name">KALAUNG & CLICK</span>
+          <span class="brand-sub">DIGITAL STUDIO</span>
+        </div>
       </a>
 
-      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#method">Process</a></li>
+        <li><a href="#copylab">Copy Lab</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#founder">#WriteWithThurein</a></li>
+      </ul>
 
-      <nav class="main-nav" id="mainNav">
-        <a href="#approach">စနစ်</a>
-        <a href="#services">ဝန်ဆောင်မှုများ</a>
-        <a href="#process">လုပ်ဆောင်ပုံ</a>
-        <a href="#audit" class="nav-cta">Free Mini Audit</a>
-      </nav>
+      <div class="nav-actions">
+        <a href="#audit" class="btn btn-primary">Free 15-Min Audit</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
     </div>
   </header>
 
   <!-- Hero Section -->
-  <section class="hero-section">
+  <section class="hero" id="top">
     <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="eyebrow-pill">JANUARY 2027 LAUNCH · #WRITEWITHTHUREIN</div>
-        <h1>စာသားကောင်းရုံနဲ့ မပြီးဘဲ <span class="text-amber">တကယ်ရောင်းအားထွက်စေမယ့်</span> Marketing စနစ်</h1>
-        <p class="hero-subtitle">
-          မြန်မာ SME လုပ်ငန်းရှင်များအတွက် <strong>ကလောင် (Strategic Copywriting)</strong> နှင့် <strong>ကလစ် (Performance Meta Ads)</strong> ကို တစ်စုတစ်စည်းတည်း ချိတ်ဆက်ပြီး Inquiry နှင့် ယုံကြည်မှုကို စနစ်တကျ တည်ဆောက်ပေးပါသည်။
-        </p>
-        <div class="hero-actions">
-          <a href="#audit" class="btn btn-primary">Free 15-Min Mini Audit ရယူရန်</a>
-          <a href="#services" class="btn btn-outline">Package နှင့် ဈေးနှုန်းများ ကြည့်ရန်</a>
+      <div>
+        <div class="eyebrow">
+          <span class="eyebrow-bar"></span>
+          <span>CONTENT & DIGITAL MARKETING STUDIO</span>
         </div>
-        <div class="hero-trust-bar">
-          <div><strong>4-Pillar</strong><span>Content System</span></div>
-          <div><strong>Data-Driven</strong><span>Ads Manager</span></div>
-          <div><strong>24-Hour</strong><span>Client Onboarding</span></div>
+        <h1>From Craft to Conversion — <span class="accent">စာသားကောင်းတွေကနေ ရောင်းအားအထိ</span></h1>
+        <p class="hero-desc">
+          Post တွေ ပုံမှန်တင်ပြီး ကြော်ငြာ Boost နေပေမယ့် Inquiry မတက်တဲ့ SME တွေအတွက် — ဝယ်သူ့စိတ်ကို ထိစေမယ့် Copywriting နဲ့ တိကျတဲ့ Facebook Ads ဗျူဟာကို တစ်နေရာတည်းမှာ စနစ်တကျ တည်ဆောက်ပေးပါတယ်။
+        </p>
+        <div class="hero-cta-group">
+          <a href="#audit" class="btn btn-primary">Free 15-Min Mini Page Audit ယူမယ် →</a>
+          <a href="#pricing" class="btn btn-outline-light">Service Packages ကြည့်မယ်</a>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <div class="metric-val">4-Pillar</div>
+            <div class="metric-label">Structured Content System</div>
+          </div>
+          <div>
+            <div class="metric-val">100%</div>
+            <div class="metric-label">Ads Manager Performance Focus</div>
+          </div>
+          <div>
+            <div class="metric-val">48 Hr</div>
+            <div class="metric-label">Mini Page Audit Turnaround</div>
+          </div>
         </div>
       </div>
 
-      <div class="hero-card">
-        <div class="card-badge">WHY KALAUNG & CLICK</div>
-        <h3>Post တွေ နေ့တိုင်းတင်နေပေမယ့် ဘာကြောင့် Inbox မဝင်တာလဲ?</h3>
-        <ul class="check-list">
-          <li><strong>ရောင်းသူဘက်က စာသားချည်း ရေးနေခြင်း:</strong> ဝယ်သူ့ပြဿနာ (Pain Point) ကို အရင်မထောက်ပြနိုင်ခြင်း</li>
-          <li><strong>Boost Post ခလုတ်ကိုပဲ အားကိုးနေခြင်း:</strong> Ads Manager ဖြင့် Audience နှင့် Cost/Result ကို မထိန်းချုပ်နိုင်ခြင်း</li>
-          <li><strong>စာသားနဲ့ ကြော်ငြာ သီးခြားစီ ဖြစ်နေခြင်း:</strong> Hook၊ Visual၊ Offer နှင့် Auto-Reply Funnel မချိတ်ဆက်မိခြင်း</li>
-        </ul>
-        <div class="card-footer-note">
-          <span>ကလောင်နဲ့ ကလစ် ပေါင်းစပ်မှ ရလဒ်ထွက်မယ်</span>
+      <aside class="briefing-card">
+        <div class="briefing-header">
+          <span class="briefing-tag">Q1 2027 LAUNCH OFFER</span>
+          <span class="briefing-code">5 SPOTS ONLY</span>
         </div>
-      </div>
+        <h3>Free 15-Min Mini Page & Ad Audit</h3>
+        <p>ကြော်ငြာခ ထပ်မတိုးခင် သင့် Page ရဲ့ ဘယ်နေရာမှာ ဝယ်သူလွတ်သွားနေလဲဆိုတာ အခမဲ့ စစ်ဆေးပေးပါမယ်။</p>
+        <ul class="briefing-list">
+          <li><span class="briefing-num">01</span><span>Page Bio, Visual Hierarchy & First-Impression Scorecard</span></li>
+          <li><span class="briefing-num">02</span><span>လက်ရှိ Post ၃ ပုဒ်ရဲ့ Hook, Copy & CTA အားနည်းချက် ထောက်ပြခြင်း</span></li>
+          <li><span class="briefing-num">03</span><span>မနက်ဖြန် ချက်ချင်းပြင်သုံးနိုင်မယ့် Action Plan ၃ ချက်</span></li>
+        </ul>
+        <a href="#audit" class="btn btn-primary" style="width: 100%;" data-select-package="Free 15-Min Mini Page Audit">
+          Request Free Audit →
+        </a>
+      </aside>
     </div>
   </section>
 
-  <!-- Approach / 4 Pillars Section -->
-  <section class="section section-light" id="approach">
+  <!-- Target Industries Strip -->
+  <div class="industry-strip">
+    <div class="container industry-inner">
+      <span class="industry-title">Core Focus Industries</span>
+      <div class="industry-tags">
+        <span class="industry-pill">Healthcare & Supplements</span>
+        <span class="industry-pill">Education & Online Training</span>
+        <span class="industry-pill">E-Commerce & Local SME Brands</span>
+        <span class="industry-pill">B2B Professional Services</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core Services -->
+  <section id="services">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">OUR SYSTEM</span>
-        <h2>Kalaung & Click ရဲ့ 4-Pillar Growth System</h2>
-        <p>ကြော်ငြာထိုးရောင်းရုံသက်သက် မဟုတ်ဘဲ ဝယ်သူ သိရှိချိန်မှစ၍ ယုံကြည်ဝယ်ယူသည်အထိ ဟန်ချက်ညီညီ တည်ဆောက်ပေးပါသည်။</p>
+        <div class="eyebrow"><span class="eyebrow-bar"></span><span>CORE CAPABILITIES</span></div>
+        <h2 class="section-title">ရိုးရိုး Post ရေးပေးတာထက် — ရလဒ်ထွက်တဲ့ Marketing စနစ် တည်ဆောက်ပေးပါတယ်</h2>
+        <p class="section-desc">လုပ်ငန်းအရွယ်အစားနဲ့ လက်ရှိ Marketing Team အခြေအနေပေါ်မူတည်ပြီး လိုအပ်သလို တွဲဖက်အပ်နှံနိုင်ပါတယ်။</p>
       </div>
 
-      <div class="pillars-grid">
-        <div class="pillar-card">
-          <div class="pillar-num">01</div>
-          <h3>Authority & Value</h3>
-          <p>လုပ်ငန်းကျွမ်းကျင်မှုကို ပြသပြီး ဝယ်သူတွေအတွက် တကယ်အသုံးဝင်မယ့် ဗဟုသုတနဲ့ ဖြေရှင်းချက်များ မျှဝေခြင်း။</p>
+      <div class="cards-3">
+        <article class="corp-card">
+          <div class="card-index">01 / CONTENT STRATEGY</div>
+          <h3>Sales-Focused Copywriting</h3>
+          <p>Feature တွေချည်း ရေးပြတာမျိုးမဟုတ်ဘဲ ဝယ်သူ့ Pain Point ကို တည့်တည့်ထိပြီး Message ဝင်စေမယ့် Copywriting ဝန်ဆောင်မှု။</p>
+          <ul class="check-list">
+            <li>4-Pillar Monthly Content Calendar</li>
+            <li>Scroll-Stopping Hooks & Clear CTAs</li>
+            <li>Policy-Safe Ad Copy (Healthcare & Beauty)</li>
+            <li>Designer-Ready Visual Briefs</li>
+          </ul>
+        </article>
+
+        <article class="corp-card">
+          <div class="card-index">02 / EXECUTION & CREATIVE</div>
+          <h3>Full Facebook Page Management</h3>
+          <p>လုပ်ငန်းရှင်ကိုယ်တိုင် Content နဲ့ Design ခေါင်းစားစရာမလိုအောင် တစ်လစာ စနစ်တကျ ဖန်တီးစီမံပေးခြင်း။</p>
+          <ul class="check-list">
+            <li>4:5 High-Converting Graphic & Carousels</li>
+            <li>Short-Form Video / Reels Editing</li>
+            <li>Consistent Brand Identity & Scheduling</li>
+            <li>Comment Moderation & Monthly Reporting</li>
+          </ul>
+        </article>
+
+        <article class="corp-card">
+          <div class="card-index">03 / PERFORMANCE MEDIA</div>
+          <h3>Facebook Ads & Funnel Setup</h3>
+          <p>Boost ခလုတ်နှိပ်ရုံနဲ့ ဘတ်ဂျက်မကုန်စေဘဲ Meta Ads Manager မှတစ်ဆင့် Target Audience အတိအကျ ချိန်ညှိပေးခြင်း။</p>
+          <ul class="check-list">
+            <li>Meta Ads Manager Campaign Architecture</li>
+            <li>Audience & Creative A/B Testing</li>
+            <li>Retargeting Funnel Optimization</li>
+            <li>Data-Driven Monthly KPI Review</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Step Method -->
+  <section id="method" class="method-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow"><span class="eyebrow-bar"></span><span>OUR METHODOLOGY</span></div>
+        <h2 class="section-title">The "Craft to Conversion" 3-Step Process</h2>
+        <p class="section-desc">Client အသစ်တိုင်းကို စိတ်ကူးပေါ်သလို မလုပ်ဘဲ တိုင်းတာလို့ရတဲ့ SOP စနစ် ၃ ဆင့်နဲ့ ကိုင်တွယ်ပါတယ်။</p>
+      </div>
+
+      <div class="method-grid">
+        <div class="method-step">
+          <span class="step-badge">STEP 01 • DAY 1–3</span>
+          <h3>Audit & Positioning</h3>
+          <p>လက်ရှိ Page, Ad Account နဲ့ ပြိုင်ဘက်ဈေးကွက်ကို သုံးသပ်ပြီး ဝယ်သူဆုံးဖြတ်ချက်ချစေမယ့် Core Message နဲ့ 4-Pillar Roadmap ချမှတ်ပါတယ်။</p>
         </div>
-        <div class="pillar-card">
-          <div class="pillar-num">02</div>
-          <h3>Proof & Trust</h3>
-          <p>Customer Feedback၊ Before/After နှိုင်းယှဉ်ချက်နှင့် လက်တွေ့ရလဒ်များဖြင့် ယုံကြည်စိတ်ချမှု တည်ဆောက်ခြင်း။</p>
+        <div class="method-step">
+          <span class="step-badge">STEP 02 • DAY 4–15</span>
+          <h3>Strategic Craft</h3>
+          <p>တစ်လစာ Content Calendar ကို ကြိုတင်အတည်ပြုချက်ယူပြီး Conversion-focused Copywriting, Graphic Design နဲ့ Reels တွေကို Brand Identity တစ်ပြေးညီ ထုတ်လုပ်ပါတယ်။</p>
         </div>
-        <div class="pillar-card">
-          <div class="pillar-num">03</div>
-          <h3>Conversion Offer</h3>
-          <p>ဝယ်သူ့ပြဿနာကို ထိမိစေသော Hook နှင့် ရှင်းလင်းပြတ်သားသော Offer / CTA များဖြင့် Inquiry ခေါ်ယူခြင်း။</p>
-        </div>
-        <div class="pillar-card">
-          <div class="pillar-num">04</div>
-          <h3>Performance Ads</h3>
-          <p>Meta Ads Manager မှတစ်ဆင့် စနစ်တကျ Targeting ချခြင်း၊ Creative Test လုပ်ခြင်းနှင့် Cost/Lead ထိန်းချုပ်ခြင်း။</p>
+        <div class="method-step">
+          <span class="step-badge">STEP 03 • DAY 16–30</span>
+          <h3>Performance & Scale</h3>
+          <p>Ads Manager မှာ Creative & Audience စမ်းသပ်ထိန်းညှိပြီး လကုန်တိုင်း ရှင်းလင်းတဲ့ Performance Report နဲ့ နောက်လအတွက် Growth Plan ပြန်လည်ဆွေးနွေးပါတယ်။</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Services & Q1 Launch Rates -->
-  <section class="section section-dark" id="services">
+  <!-- Interactive Before & After Copy Lab -->
+  <section id="copylab" class="copylab-section">
     <div class="container">
-      <div class="section-header light">
-        <span class="section-tag">Q1 2027 LAUNCH PACKAGES</span>
-        <h2>သင့်လုပ်ငန်းအရွယ်အစားနဲ့ ကိုက်ညီမယ့် ဝန်ဆောင်မှုများ</h2>
-        <p>ပွင့်လင်းမြင်သာသော နှုန်းထားများနှင့် တိကျသော Deliverable များဖြင့် စတင်လက်တွဲနိုင်ပါသည်။</p>
+      <div class="section-header">
+        <div class="eyebrow"><span class="eyebrow-bar"></span><span>INTERACTIVE COPY LAB</span></div>
+        <h2 class="section-title">Before & After — စာသားပြောင်းလိုက်ရုံနဲ့ ဘာတွေကွာသွားလဲ?</h2>
+        <p class="section-desc">အောက်က လုပ်ငန်းအမျိုးအစား Tab တွေကို နှိပ်ပြီး ပုံမှန် Post နဲ့ Kalaung & Click ရဲ့ Conversion Copy ကို နှိုင်းယှဉ်ကြည့်ပါ။</p>
+      </div>
+
+      <div class="lab-tabs" role="tablist">
+        <button class="lab-tab active" data-lab="sme" role="tab">Local SME / Skincare</button>
+        <button class="lab-tab" data-lab="health" role="tab">Healthcare & Supplements</button>
+        <button class="lab-tab" data-lab="edu" role="tab">Education & Online Class</button>
+      </div>
+
+      <div class="lab-grid">
+        <div class="copy-box before">
+          <span class="copy-label">✕ BEFORE — ပုံမှန် မရောင်းရတဲ့ပုံစံ</span>
+          <div class="copy-sample" id="labBeforeText"></div>
+          <div class="copy-note" id="labBeforeNote"></div>
+        </div>
+        <div class="copy-box after">
+          <span class="copy-label">✓ AFTER — KALAUNG & CLICK REWRITE</span>
+          <div class="copy-sample" id="labAfterText"></div>
+          <div class="copy-note" id="labAfterNote"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Packages & MMK Rate Card -->
+  <section id="pricing" class="dark-section">
+    <div class="container">
+      <div class="section-header center">
+        <div class="eyebrow"><span class="eyebrow-bar"></span><span>TRANSPARENT INVESTMENT</span></div>
+        <h2 class="section-title">Service Packages & Rate Card (MMK)</h2>
+        <p class="section-desc">လုပ်ငန်းလိုအပ်ချက်အလိုက် ရွေးချယ်နိုင်တဲ့ Package ၃ မျိုး — Q1 2027 Launch Rate ဖြင့် စတင်လက်တွဲနိုင်ပါပြီ။</p>
+      </div>
+
+      <div class="rate-toggle-wrap">
+        <div class="rate-toggle" role="group" aria-label="Rate Schedule Toggle">
+          <button class="rate-btn active" id="btnQ1Rate" type="button">Q1 2027 Launch Rate</button>
+          <button class="rate-btn" id="btnStdRate" type="button">Standard Agency Rate</button>
+        </div>
       </div>
 
       <div class="pricing-grid">
         <!-- Tier 1 -->
         <div class="price-card">
-          <div class="tier-label">TIER 1 · CONTENT SYSTEM</div>
+          <div class="tier-label">TIER 01 • MONTHLY</div>
           <h3>Growth Content Package</h3>
-          <div class="price-tag">400,000 <span>MMK / လ</span></div>
-          <p class="tier-desc">In-house Designer ရှိပြီးသား Page များအတွက် စနစ်ကျသော စာသားနှင့် ဗျူဟာပိုင်း ပံ့ပိုးမှု။</p>
-          <ul class="tier-features">
-            <li>Monthly 4-Pillar Content Calendar</li>
-            <li>Sales & Value Copywriting (၁၂ ပုဒ်)</li>
-            <li>Designer အတွက် အသေးစိတ် Design Briefs</li>
-            <li>Ad Copy Variations (၃ မျိုး)</li>
-            <li>လကုန် Content Performance Review</li>
+          <p class="tier-target">In-house Designer ရှိပြီးသား SME များနှင့် စာသားအားနည်းနေသော Page များအတွက်</p>
+          <div class="price-amount">
+            <span data-q1="400,000" data-std="500,000" class="dynamic-price">400,000</span>
+            <span class="price-unit">MMK / လ</span>
+          </div>
+          <ul class="price-features">
+            <li>Monthly Content Calendar + Copywriting ၁၂ ပုဒ်</li>
+            <li>Post တိုင်းအတွက် အသေးစိတ် Design Brief</li>
+            <li>Sales & Policy-Safe Ad Copy ၃ မျိုး</li>
+            <li>Post တစ်ပုဒ်လျှင် ပြင်ဆင်ခွင့် (Revisions) ၂ ကြိမ်</li>
+            <li>လကုန် Content Performance Review (၁၅ မိနစ်)</li>
           </ul>
-          <button class="btn btn-outline full-width select-package-btn" data-package="Tier 1 — Growth Content Package (400,000 MMK/လ)">
-            ဒီ Package အတွက် မေးမြန်းမည်
-          </button>
+          <a href="#audit" class="btn btn-outline-light" style="width:100%;" data-select-package="Tier 1: Growth Content Package">
+            Select Tier 1
+          </a>
         </div>
 
         <!-- Tier 2 (Featured) -->
         <div class="price-card featured">
-          <div class="popular-badge">MOST COMPLETE</div>
-          <div class="tier-label">TIER 2 · DONE-FOR-YOU</div>
+          <span class="popular-tag">MOST POPULAR</span>
+          <div class="tier-label">TIER 02 • FULL RETAINER</div>
           <h3>Full Digital Retainer</h3>
-          <div class="price-tag">950,000 <span>MMK / လ</span></div>
-          <p class="tier-desc">Content ရေးသားခြင်း၊ ဒီဇိုင်းဖန်တီးခြင်းနှင့် Meta Ads ကို တစ်နေရာတည်း အပြီးအစီး အပ်နှံလိုသူများအတွက်။</p>
-          <ul class="tier-features">
-            <li>Content Calendar & Copywriting (၁၆ ပုဒ်)</li>
-            <li>4:5 Custom Graphic Designs (၁၂ ခု)</li>
-            <li>Short-Form Reels / Video Edits (၄ ခု)</li>
-            <li>Page Scheduling & Meta Ads Management</li>
-            <li>Weekly Snapshot & Monthly 4-Metric Report</li>
+          <p class="tier-target">Marketing Team မရှိသေးသော SME များ — Content, Design, Video နှင့် Ads အစအဆုံး အပ်လိုသူများအတွက်</p>
+          <div class="price-amount">
+            <span data-q1="950,000" data-std="1,200,000" class="dynamic-price">950,000</span>
+            <span class="price-unit">MMK / လ</span>
+          </div>
+          <ul class="price-features">
+            <li>Content Calendar + Sales Copywriting ၁၆ ပုဒ်</li>
+            <li>Static / Carousel Graphic Design ၁၂ ခု</li>
+            <li>Short-Form Video / Reels Editing ၄ ခု</li>
+            <li>Full Page Scheduling & Comment Moderation</li>
+            <li>Meta Ads Manager Setup & Optimization ($300 spend အထိ)</li>
+            <li>Monthly PDF Performance Report + 30-Min Strategy Call</li>
           </ul>
-          <button class="btn btn-primary full-width select-package-btn" data-package="Tier 2 — Full Digital Retainer (950,000 MMK/လ)">
-            ဒီ Package အတွက် မေးမြန်းမည်
-          </button>
+          <a href="#audit" class="btn btn-primary" style="width:100%;" data-select-package="Tier 2: Full Digital Retainer">
+            Select Tier 2 →
+          </a>
         </div>
 
         <!-- Tier 3 -->
         <div class="price-card">
-          <div class="tier-label">TIER 3 · ONE-TIME SETUP</div>
+          <div class="tier-label">TIER 03 • ONE-TIME</div>
           <h3>Audit & Strategy Setup</h3>
-          <div class="price-tag">250,000 <span>MMK / တစ်ကြိမ်</span></div>
-          <p class="tier-desc">လစဉ် Retainer မယူခင် လက်ရှိ Page နဲ့ Ads အားနည်းချက်တွေကို အရင်စစ်ဆေးပြင်ဆင်လိုသူများအတွက်။</p>
-          <ul class="tier-features">
-            <li>Full Page & Meta Ad Account Audit Report</li>
-            <li>လာမည့် ၃ လစာ Content Roadmap</li>
-            <li>Messenger Funnel & Auto-Reply Setup</li>
-            <li>60-Min Strategy & Action Plan Session</li>
+          <p class="tier-target">ကြော်ငြာရှုံးနေသော (သို့) ကိုယ်တိုင် Run ရန် လမ်းကြောင်းအတိအကျ လိုချင်သော Page များအတွက်</p>
+          <div class="price-amount">
+            <span data-q1="250,000" data-std="350,000" class="dynamic-price">250,000</span>
+            <span class="price-unit">MMK (တစ်ကြိမ်)</span>
+          </div>
+          <ul class="price-features">
+            <li>Full Page & Meta Ad Account Audit Report (PDF)</li>
+            <li>၃ လစာ 4-Pillar Content Roadmap + Sample Copy ၃ ပုဒ်</li>
+            <li>Page Bio, Pinned Post & Messenger Auto-Reply Setup</li>
+            <li>Core Target Audience & Ad Funnel Setup</li>
+            <li>45-Min 1-on-1 Strategy Consultation Call</li>
           </ul>
-          <button class="btn btn-outline full-width select-package-btn" data-package="Tier 3 — Audit & Strategy Setup (250,000 MMK)">
-            ဒီ Package အတွက် မေးမြန်းမည်
-          </button>
+          <a href="#audit" class="btn btn-outline-light" style="width:100%;" data-select-package="Tier 3: Audit & Strategy Setup">
+            Select Tier 3
+          </a>
+        </div>
+      </div>
+
+      <div class="terms-panel">
+        <div>
+          <strong>Facebook Ad Spend</strong>
+          ဖော်ပြပါ နှုန်းထားများတွင် Facebook ကြော်ငြာခ မပါဝင်ပါ — Client ၏ ကတ်ဖြင့် တိုက်ရိုက်ချိတ်ဆက်ပေးချေရမည်။
+        </div>
+        <div>
+          <strong>Audit Upgrade Credit</strong>
+          Tier 3 ဝယ်ယူပြီး ၁၄ ရက်အတွင်း ၃ လစာ Retainer ကူးပြောင်းပါက Audit ကြေး၏ ၅၀% ကို ပြန်လည်လျှော့ပေးမည်။
+        </div>
+        <div>
+          <strong>Add-On & Production</strong>
+          Extra Post/Design (55k), Extra Reels (45k–75k) နှင့် On-site Product Photoshoot များကို သီးခြား Quotation ပေးပါသည်။
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Process Section -->
-  <section class="section section-light" id="process">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">WORKFLOW</span>
-        <h2>စတင်လက်တွဲပုံ အဆင့် (၄) ဆင့်</h2>
-        <p>ရှုပ်ထွေးမှုမရှိဘဲ ၂၄ နာရီအတွင်း စနစ်တကျ စတင်အလုပ်လုပ်နိုင်ရန် စီစဉ်ထားပါသည်။</p>
+  <!-- Founder & #WriteWithThurein -->
+  <section id="founder">
+    <div class="container founder-grid">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-bar"></span><span>FOUNDER-LED INSIGHTS</span></div>
+        <h2 class="section-title">Founded by Thurein (<span style="color: var(--amber-600);">#WriteWithThurein</span>)</h2>
+        <p class="section-desc" style="margin-bottom: 18px;">
+          <strong>Kalaung & Click</strong> ကို "စာသားကောင်းတွေက လုပ်ငန်းရဲ့ အကောင်းဆုံး အရောင်းဝန်ထမ်းဖြစ်တယ်" ဆိုတဲ့ ယုံကြည်ချက်နဲ့ တည်ထောင်ထားပါတယ်။ Healthcare, Supplements နဲ့ SME Digital Marketing လက်တွေ့အတွေ့အကြုံတွေကို အခြေခံပြီး အလုပ်မဖြစ်တဲ့ Theory တွေအစား ရလဒ်ထွက်တဲ့ Execution ကိုပဲ အဓိကထားပါတယ်။
+        </p>
+        <p class="section-desc" style="margin-bottom: 26px;">
+          ကျွန်တော်တို့နဲ့ အလုပ်မအပ်သေးရင်တောင် Facebook Page မှာ အပတ်စဉ် မျှဝေနေတဲ့ <strong>#WriteWithThurein</strong> Marketing Framework တွေကို အခမဲ့ လေ့လာအသုံးချနိုင်ပါတယ်။
+        </p>
+        <a id="founderFbBtn" href="https://www.facebook.com/kalaungandclick" target="_blank" rel="noopener" class="btn btn-navy">
+          Follow #WriteWithThurein on Facebook →
+        </a>
       </div>
 
-      <div class="steps-grid">
-        <div class="step-item">
-          <span>Step 01</span>
-          <h4>Mini Audit & Discovery</h4>
-          <p>သင့်လုပ်ငန်း Page နှင့် ကြော်ငြာအခြေအနေကို အခမဲ့ အကြမ်းဖျင်း စစ်ဆေးပြီး ကိုက်ညီမည့် လမ်းကြောင်း ဆွေးနွေးခြင်း။</p>
-        </div>
-        <div class="step-item">
-          <span>Step 02</span>
-          <h4>24-Hour Onboarding</h4>
-          <p>Onboarding Form၊ Google Drive Folder နှင့် Meta Access များကို စနစ်တကျ ချိတ်ဆက်ပြီး Kick-off ပြုလုပ်ခြင်း။</p>
-        </div>
-        <div class="step-item">
-          <span>Step 03</span>
-          <h4>Production & Launch</h4>
-          <p>4-Pillar Copywriting၊ 4:5 Design နှင့် Meta Ads Campaign များကို Approval ယူ၍ စတင် Publish / Run ခြင်း။</p>
-        </div>
-        <div class="step-item">
-          <span>Step 04</span>
-          <h4>4-Metric Review</h4>
-          <p>Reach/Hook၊ Cost/Lead၊ Inquiry Quality တို့ကို တိုင်းတာပြီး နောက်လအတွက် ပိုကောင်းအောင် ပြင်ဆင်တိုးချဲ့ခြင်း။</p>
-        </div>
+      <div class="founder-card">
+        <div class="card-index" style="margin-bottom: 6px;">WEEKLY CONTENT SCHEDULE</div>
+        <h3 style="font-size: 20px; margin-bottom: 4px;">Facebook Page မှာ အပတ်စဉ် ရရှိမည့် Insights</h3>
+        <ul class="schedule-list">
+          <li>
+            <span class="day-pill">အင်္ဂါ</span>
+            <div><strong>#WriteWithThurein Frameworks:</strong> SME တွေ လက်တွေ့သုံးနိုင်မယ့် Copywriting & Ads ဗျူဟာများ</div>
+          </li>
+          <li>
+            <span class="day-pill">ကြာသပတေး</span>
+            <div><strong>Before & After Breakdown:</strong> မရောင်းရတဲ့ Ad Copy တွေကို ဝယ်ချင်အောင် ပြန်ပြင်ရေးပြခြင်း</div>
+          </li>
+          <li>
+            <span class="day-pill">စနေ</span>
+            <div><strong>Marketing Systems:</strong> Content Calendar, Design Brief နဲ့ AI Workflow Checklist များ</div>
+          </li>
+          <li>
+            <span class="day-pill">တနင်္ဂနွေ</span>
+            <div><strong>Proof & Strategy:</strong> Case Studies, Page Growth Insights နှင့် Free Audit ဖိတ်ခေါ်ချက်များ</div>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- Free Mini Audit & Contact Section -->
-  <section class="section section-audit" id="audit">
-    <div class="container audit-grid">
-      <div class="audit-info">
-        <span class="section-tag">FREE 15-MIN MINI AUDIT</span>
-        <h2>သင့် Page နဲ့ Ads မှာ ဘာတွေ ပြင်ဖို့လိုနေလဲ အခမဲ့ စစ်ဆေးကြည့်ပါ</h2>
-        <p>
-          လစဉ်ဝန်ဆောင်မှု မယူခင် သင့်လုပ်ငန်း Facebook Page ရဲ့ Positioning၊ Hook/Copywriting နဲ့ Meta Ads အခြေအနေကို ၁၅ မိနစ်စာ အခမဲ့ သုံးသပ်ပေးပါမယ်။
+  <!-- Free Audit & Brief Builder -->
+  <section id="audit" class="dark-section">
+    <div class="container contact-grid">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-bar"></span><span>START A CONVERSATION</span></div>
+        <h2 class="section-title">သင့် Page အတွက် Free 15-Min Mini Audit (သို့) Consultation တောင်းဆိုပါ</h2>
+        <p class="section-desc">
+          ညာဘက်က Form မှာ လုပ်ငန်းအချက်အလက် အကျဉ်းချုပ်ဖြည့်ပြီး ခလုတ်နှိပ်လိုက်တာနဲ့ စာသားအသင့်စီပြီးသား Messenger သို့မဟုတ် Email ဆီ တိုက်ရိုက်ပို့နိုင်ပါတယ်။
         </p>
 
-        <div class="direct-contacts">
+        <div class="contact-meta">
           <div class="contact-row">
-            <strong>Facebook Page:</strong>
-            <a id="fbLink" href="https://www.facebook.com/kalaungandclick" target="_blank" rel="noopener">facebook.com/kalaungandclick</a>
+            <span>FACEBOOK PAGE & MESSENGER</span>
+            <a id="contactFbDisplay" href="https://www.facebook.com/kalaungandclick" target="_blank" rel="noopener">fb.com/kalaungandclick</a>
           </div>
           <div class="contact-row">
-            <strong>Phone / Viber:</strong>
-            <a id="phoneLink" href="tel:+959951315262">09951315262</a>
+            <span>BUSINESS EMAIL</span>
+            <a id="contactEmailDisplay" href="mailto:myogyiwriter@gmail.com">myogyiwriter@gmail.com</a>
           </div>
           <div class="contact-row">
-            <strong>Email:</strong>
-            <a id="emailLink" href="mailto:myogyiwriter@gmail.com">myogyiwriter@gmail.com</a>
+            <span>PHONE / VIBER (OFFICE HOURS: 9 AM – 6 PM)</span>
+            <a id="contactPhoneDisplay" href="tel:+959951315262" style="color: #FFFFFF; font-size: 14px; font-weight: 500;">09951315262</a>
           </div>
-        </div>
-
-        <div class="quick-buttons">
-          <a id="messengerBtn" href="https://m.me/kalaungandclick" target="_blank" rel="noopener" class="btn btn-primary">
-            Messenger မှ တိုက်ရိုက်စာပို့ရန်
-          </a>
-          <a id="viberBtn" href="viber://chat?number=%2B959951315262" class="btn btn-outline-light">
-            Viber မှ ဆက်သွယ်ရန်
-          </a>
         </div>
       </div>
 
       <div class="audit-form-card">
-        <h3>Audit / Inquiry အချက်အလက် ပေးပို့ရန်</h3>
-        <form id="inquiryForm">
-          <div class="form-group">
-            <label for="clientName">သင့်အမည် *</label>
-            <input type="text" id="clientName" placeholder="ဥပမာ — ကိုကျော်ဇင်" required />
+        <h3 style="font-size: 20px; margin-bottom: 6px;">Quick Inquiry & Audit Brief Builder</h3>
+        <p style="font-size: 13.5px; color: var(--text-muted); margin-bottom: 22px;">အချက်အလက်ဖြည့်ပြီး အဆင်ပြေရာ Channel ကနေ ပေးပို့နိုင်ပါတယ်။ ၄၈ နာရီအတွင်း ပြန်လည်ဆက်သွယ်ပေးပါမယ်။</p>
+
+        <form id="briefForm" onsubmit="return false;">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="clientName">အမည် (Your Name) *</label>
+              <input type="text" id="clientName" placeholder="ဥပမာ — Ko Min / Ma Su" required />
+            </div>
+            <div class="form-group">
+              <label for="brandName">Brand / လုပ်ငန်းအမည် *</label>
+              <input type="text" id="brandName" placeholder="ဥပမာ — Apex Wellness" required />
+            </div>
+            <div class="form-group full">
+              <label for="pageLink">Facebook Page Link *</label>
+              <input type="url" id="pageLink" placeholder="https://facebook.com/yourpage" required />
+            </div>
+            <div class="form-group">
+              <label for="industry">လုပ်ငန်းအမျိုးအစား (Industry)</label>
+              <select id="industry">
+                <option value="Healthcare / Supplements">Healthcare & Supplements</option>
+                <option value="Education / Online Training">Education & Online Training</option>
+                <option value="E-Commerce / Skincare / Retail">E-Commerce / Retail / Beauty</option>
+                <option value="B2B / Local Service">B2B / Local SME Service</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="packageSelect">စိတ်ဝင်စားသော ဝန်ဆောင်မှု</label>
+              <select id="packageSelect">
+                <option value="Free 15-Min Mini Page Audit">Free 15-Min Mini Page Audit</option>
+                <option value="Tier 1: Growth Content Package">Tier 1: Growth Content Package</option>
+                <option value="Tier 2: Full Digital Retainer">Tier 2: Full Digital Retainer</option>
+                <option value="Tier 3: Audit & Strategy Setup">Tier 3: Audit & Strategy Setup</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="challenge">လက်ရှိ အဓိကကြုံနေရတဲ့ ပြဿနာ (Optional)</label>
+              <textarea id="challenge" rows="3" placeholder="ဥပမာ — Boost နှိပ်ပေမယ့် Inquiry မတက်ဘူး / Content ပုံမှန်ရေးဖို့ အချိန်မရှိဘူး"></textarea>
+            </div>
           </div>
-          <div class="form-group">
-            <label for="businessName">လုပ်ငန်း / Facebook Page အမည် *</label>
-            <input type="text" id="businessName" placeholder="ဥပမာ — Moe Tea House" required />
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-primary" id="btnSendMessenger">Send via Messenger →</button>
+            <button type="button" class="btn btn-navy" id="btnSendEmail">Send via Email</button>
+            <button type="button" class="btn btn-outline-dark" id="btnCopyBrief">Copy Brief</button>
           </div>
-          <div class="form-group">
-            <label for="contactPhone">ဖုန်း / Viber နံပါတ် *</label>
-            <input type="tel" id="contactPhone" placeholder="09xxxxxxxxx" required />
-          </div>
-          <div class="form-group">
-            <label for="selectedService">စိတ်ဝင်စားသည့် အစီအစဉ် *</label>
-            <select id="selectedService">
-              <option value="Free 15-Min Mini Page & Ad Audit">Free 15-Min Mini Page & Ad Audit</option>
-              <option value="Tier 1 — Growth Content Package (400,000 MMK/လ)">Tier 1 — Growth Content Package (400,000 MMK/လ)</option>
-              <option value="Tier 2 — Full Digital Retainer (950,000 MMK/လ)">Tier 2 — Full Digital Retainer (950,000 MMK/လ)</option>
-              <option value="Tier 3 — Audit & Strategy Setup (250,000 MMK)">Tier 3 — Audit & Strategy Setup (250,000 MMK)</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="clientMessage">လက်ရှိ ကြုံနေရတဲ့ အခက်အခဲ (သို့) Page Link</label>
-            <textarea id="clientMessage" rows="3" placeholder="Facebook Page Link သို့မဟုတ် မေးမြန်းလိုသည်များ ရေးခဲ့ပါ..."></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary full-width">Messenger / Email မှတစ်ဆင့် ပေးပို့မည်</button>
-          <p class="form-note" id="formStatusNote"></p>
+          <div class="toast" id="formToast"></div>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>KALAUNG & CLICK (ကလောင်နဲ့ ကလစ်)</strong>
-        <p>Strategic Copywriting & Performance Meta Ads Agency · Yangon, Myanmar</p>
+  <!-- Footer (100% English Brand Lockup) -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <a href="#top" class="brand-lockup dark">
+          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="K&C Logo">
+            <rect width="64" height="64" rx="6" fill="#1E293B"/>
+            <path d="M11 19H16.5V29.8L25.2 19H31.8L22.2 30.8L32.4 45H25.5L18.1 34.4L16.5 36.3V45H11V19Z" fill="#F8FAFC"/>
+            <text x="27.5" y="39" fill="#F59E0B" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="16">&</text>
+            <path d="M51.5 24.4C49.7 22.3 47.4 21.3 44.6 21.3C39.8 21.3 36.4 24.8 36.4 30.1C36.4 35.4 39.8 38.9 44.6 38.9C46.8 38.9 48.6 38.2 50.1 36.8L53 40.2C50.7 42.5 47.9 43.7 44.3 43.7C36.7 43.7 31.1 38.2 31.1 30.1C31.1 22 36.7 16.5 44.4 16.5C48.3 16.5 51.5 17.9 53.9 20.7L51.5 24.4Z" fill="#F8FAFC"/>
+            <path d="M47 37L56.5 41.2L52.6 42.9L55 47.2L52.2 48.7L49.8 44.4L47 47.5V37Z" fill="#F59E0B"/>
+          </svg>
+          <div class="brand-wordmark">
+            <span class="brand-name">KALAUNG & CLICK</span>
+            <span class="brand-sub">DIGITAL STUDIO</span>
+          </div>
+        </a>
+
+        <div class="footer-links">
+          <a href="#services">Services</a>
+          <a href="#method">Process</a>
+          <a href="#copylab">Copy Lab</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#founder">#WriteWithThurein</a>
+          <a href="#audit">Free Audit</a>
+        </div>
       </div>
-      <div class="footer-links">
-        <a href="https://www.facebook.com/kalaungandclick" target="_blank" rel="noopener">Facebook</a>
-        <a href="mailto:myogyiwriter@gmail.com">myogyiwriter@gmail.com</a>
-        <a href="tel:+959951315262">09951315262</a>
+
+      <div class="footer-bottom">
+        <span>© 2027 KALAUNG & CLICK DIGITAL STUDIO. All rights reserved.</span>
+        <span>From Craft to Conversion • Yangon, Myanmar</span>
       </div>
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
+  <!-- External Script -->
+  <script src="js/main.js"></script>
 </body>
 </html>
