@@ -1632,9 +1632,9 @@
        1. BRAND CONTACT CONFIG — ဒီတစ်နေရာတည်းမှာ ပြင်ရုံနဲ့ Website တစ်ခုလုံး Update ဖြစ်ပါမယ်
        ========================================================== */
     const BRAND_CONFIG = {
-      facebookUsername: "kalaungandclick",        // Facebook Page Username ထည့်ပါ
-      email: "kalaungandclick@gmail.com",         // Business Email ထည့်ပါ
-      phoneDisplay: "+95 9 XXX XXX XXX"           // Viber / Phone နံပါတ် ထည့်ပါ
+      facebookUsername: "https://www.facebook.com/kalaungandclick",        // Facebook Page Username ထည့်ပါ
+      email: "myogyiwriter@gmail.com",         // Business Email ထည့်ပါ
+      phoneDisplay: "+95 9 951315262"          // Viber / Phone နံပါတ် ထည့်ပါ
     };
 
     // Apply Contact Config
@@ -1644,11 +1644,11 @@
     document.getElementById("contactEmailDisplay").href = "mailto:" + BRAND_CONFIG.email;
 
     const fbUrl = "https://facebook.com/" + BRAND_CONFIG.facebookUsername;
-    document.getElementById("topFbLink").textContent = "https://www.facebook.com/kalaungandclick;
-    document.getElementById("topFbLink").href = https://www.facebook.com/kalaungandclick;
-    document.getElementById("founderFbBtn").href = https://www.facebook.com/kalaungandclick;
-    document.getElementById("contactFbDisplay").textContent = "https://www.facebook.com/kalaungandclick";
-    document.getElementById("contactFbDisplay").href = https://www.facebook.com/kalaungandclick;
+    document.getElementById("topFbLink").textContent = "fb.com/" + BRAND_CONFIG.facebookUsername;
+    document.getElementById("topFbLink").href = fbUrl;
+    document.getElementById("founderFbBtn").href = fbUrl;
+    document.getElementById("contactFbDisplay").textContent = "fb.com/" + BRAND_CONFIG.facebookUsername;
+    document.getElementById("contactFbDisplay").href = fbUrl;
     document.getElementById("contactPhoneDisplay").textContent = BRAND_CONFIG.phoneDisplay;
 
     /* ==========================================================
@@ -1761,7 +1761,7 @@
       if (navigator.clipboard) {
         navigator.clipboard.writeText(text).catch(() => {});
       }
-      const messengerUrl = "https://m.me/" + https://www.facebook.com/kalaungandclick + "?text=" + encodeURIComponent(text);
+      const messengerUrl = "https://m.me/" + BRAND_CONFIG.facebookUsername + "?text=" + encodeURIComponent(text);
       window.open(messengerUrl, "_blank", "noopener");
       showToast("Messenger ဖွင့်ပေးလိုက်ပါပြီ — စာသားကိုလည်း Clipboard ထဲ Copy ကူးပေးထားပါတယ် (Paste လုပ်ပြီး ပို့နိုင်ပါတယ်)။");
     }
